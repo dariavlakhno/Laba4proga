@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba4proga\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC7D77F1-EE62-4563-BA68-FAD0CF991996}|laba4proga\\laba4proga.csproj|c:\\users\\lenovo\\desktop\\labaproga\\laba4proga\\laba4proga\\decorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC7D77F1-EE62-4563-BA68-FAD0CF991996}|laba4proga\\laba4proga.csproj|solutionrelative:laba4proga\\decorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC7D77F1-EE62-4563-BA68-FAD0CF991996}|laba4proga\\laba4proga.csproj|c:\\users\\lenovo\\desktop\\labaproga\\laba4proga\\laba4proga\\proxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC7D77F1-EE62-4563-BA68-FAD0CF991996}|laba4proga\\laba4proga.csproj|solutionrelative:laba4proga\\proxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC7D77F1-EE62-4563-BA68-FAD0CF991996}|laba4proga\\laba4proga.csproj|c:\\users\\lenovo\\desktop\\labaproga\\laba4proga\\laba4proga\\adapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC7D77F1-EE62-4563-BA68-FAD0CF991996}|laba4proga\\laba4proga.csproj|solutionrelative:laba4proga\\adapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC7D77F1-EE62-4563-BA68-FAD0CF991996}|laba4proga\\laba4proga.csproj|c:\\users\\lenovo\\desktop\\labaproga\\laba4proga\\laba4proga\\facade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC7D77F1-EE62-4563-BA68-FAD0CF991996}|laba4proga\\laba4proga.csproj|solutionrelative:laba4proga\\facade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC7D77F1-EE62-4563-BA68-FAD0CF991996}|laba4proga\\laba4proga.csproj|c:\\users\\lenovo\\desktop\\labaproga\\laba4proga\\laba4proga\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC7D77F1-EE62-4563-BA68-FAD0CF991996}|laba4proga\\laba4proga.csproj|solutionrelative:laba4proga\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC7D77F1-EE62-4563-BA68-FAD0CF991996}|laba4proga\\laba4proga.csproj|c:\\users\\lenovo\\desktop\\labaproga\\laba4proga\\laba4proga\\interface1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC7D77F1-EE62-4563-BA68-FAD0CF991996}|laba4proga\\laba4proga.csproj|solutionrelative:laba4proga\\interface1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Facade.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba4proga\\laba4proga\\Facade.cs",
+              "RelativeDocumentMoniker": "laba4proga\\Facade.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba4proga\\laba4proga\\Facade.cs",
+              "RelativeToolTip": "laba4proga\\Facade.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwAwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:13:48.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Adapter.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba4proga\\laba4proga\\Adapter.cs",
+              "RelativeDocumentMoniker": "laba4proga\\Adapter.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba4proga\\laba4proga\\Adapter.cs",
+              "RelativeToolTip": "laba4proga\\Adapter.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:11:55.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Proxy.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba4proga\\laba4proga\\Proxy.cs",
+              "RelativeDocumentMoniker": "laba4proga\\Proxy.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba4proga\\laba4proga\\Proxy.cs",
+              "RelativeToolTip": "laba4proga\\Proxy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:09:53.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Interface1.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba4proga\\laba4proga\\Interface1.cs",
+              "RelativeDocumentMoniker": "laba4proga\\Interface1.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba4proga\\laba4proga\\Interface1.cs",
+              "RelativeToolTip": "laba4proga\\Interface1.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:07:45.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "decorator.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba4proga\\laba4proga\\decorator.cs",
+              "RelativeDocumentMoniker": "laba4proga\\decorator.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba4proga\\laba4proga\\decorator.cs",
+              "RelativeToolTip": "laba4proga\\decorator.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T18:01:52.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba4proga\\laba4proga\\Program.cs",
+              "RelativeDocumentMoniker": "laba4proga\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba4proga\\laba4proga\\Program.cs",
+              "RelativeToolTip": "laba4proga\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T17:50:40.254Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+C:\Users\Lenovo\Desktop\labaproga\laba4proga\laba4proga\bin\Debug\laba4proga.exe.config
+C:\Users\Lenovo\Desktop\labaproga\laba4proga\laba4proga\bin\Debug\laba4proga.exe
+C:\Users\Lenovo\Desktop\labaproga\laba4proga\laba4proga\bin\Debug\laba4proga.pdb
+C:\Users\Lenovo\Desktop\labaproga\laba4proga\laba4proga\obj\Debug\laba4proga.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\labaproga\laba4proga\laba4proga\obj\Debug\laba4proga.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\labaproga\laba4proga\laba4proga\obj\Debug\laba4proga.exe
+C:\Users\Lenovo\Desktop\labaproga\laba4proga\laba4proga\obj\Debug\laba4proga.pdb
